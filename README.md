@@ -17,7 +17,7 @@ Estoy construyendo mi carrera en desarrollo de software con Python, usando herra
 
 ## 📦 Proyectos
 
-- **[inventario-reventa](https://github.com/tu-usuario/inventario-reventa)**: Script en Python para gestión de inventario y cálculo de ganancias de un negocio de compra y reventa. Persistencia en CSV, menú interactivo, validación de entradas.
+- **[inventario-reventa](https://github.com/rebolicobatalla-prog/inventario-reventa)**: Script en Python para gestión de inventario y cálculo de ganancias de un negocio de compra y reventa. Persistencia en CSV, menú interactivo, validación de entradas.
 
 ## 📫 Contacto
 
