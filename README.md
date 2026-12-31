@@ -22,7 +22,6 @@ Estoy construyendo mi carrera en desarrollo de software con Python, usando herra
 ## 📫 Contacto
 
 - **Email:** rebolicobatalla@gmail.com
-- **LinkedIn:** [tu perfil](https://www.linkedin.com/in/tu-perfil)
 
 ---
 
